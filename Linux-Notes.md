@@ -1,3 +1,4 @@
+# Introduction
 
 Linux Notes seeks to spread and accumulate the knowledge of Linux for everybody by thorough, detailed instructionals
 via one-page-only documentation.
