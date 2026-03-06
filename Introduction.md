@@ -3,14 +3,14 @@
 Linux Notes seeks to spread and accumulate the knowledge of Linux for everybody by thorough, detailed instructionals
 via one-page-only documentation.
 
-## Good Redundancy vs. Bad Redundancy
+# Good Redundancy vs. Bad Redundancy
 
 Good redundancy is defined as repeated information that provides instructional clarity that transfers to other topics. 
 Bad redundancy is defined as unhelpful, repeated information.
 
 Knowing the difference between good and bad redundancy is an acquired, nuanced skill.
 
-## One Page Only (OPO)
+# One Page Only (OPO)
 
 This project is inspired by Arch Linuxs' wiki page and commitment to concise and helpful information.
 
@@ -25,7 +25,7 @@ rather than alt-tabbing through endless hyperlinks.
 
 Linux-Notes seeks to be a companion and not a competitor to Arch linux wiki. That a fine balance between minimalism and redundancy are both encouraged rather than if one philosophy is superior to the other. 
 
-## Community Driven
+# Community Driven
 
 Linux Notes is entirely open-source and actively encourages all levels of 
 experience to participate to this repo.
